@@ -1,0 +1,60 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Node.js / Frontend / Hardhat Node Modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend Build
+frontend/dist/
+frontend/.cache/
+
+# Hardhat / Blockchain Build Artifacts
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain/
+blockchain/typechain-types/
+blockchain/coverage/
+blockchain/coverage.json
+blockchain/deployments/
+
+# Go / Backend binaries and builds
+backend/cmd/cmd.exe
+backend/cmd.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/scratch/
+
+# Local Database Files
+*.db
+*.sqlite
+*.sqlite3
+backend/database/*.db
+
